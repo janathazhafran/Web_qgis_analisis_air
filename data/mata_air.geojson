@@ -1,0 +1,1491 @@
+{
+  "type": "FeatureCollection",
+  "name": "Titik_Mata_Air_Bappeda_Grobogan",
+  "source": "SIMINFRA Bappeda Kabupaten Grobogan (99 Titik Mata Air)",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "WADMKC": "Kedungjati",
+        "Status_Air": "Kritis",
+        "sumber_air": "Sumur Gali & Dropping Tangki",
+        "jumlah_mata_air": 11,
+        "total_debit_lt_dt": 43.0,
+        "debit_mata_air": "43 L/dt",
+        "kategori_debit": "Rendah",
+        "nama_mata_air": "Sendang Mliwung Lanang (10 L/dt), Sendang Mliwung Wedok (5 L/dt)",
+        "mata_air_terkelola": 11,
+        "mata_air_belum": 0,
+        "kondisi_mata_air": "11 dari 11 titik sudah dikelola (100% terkelola)",
+        "desa_lokasi": "Jumo, Kalimaro, Ngombak (+1 desa)",
+        "daftar_mata_air": [
+          {
+            "no": 5,
+            "nama": "Sendang Mliwung Lanang",
+            "desa": "Kalimaro",
+            "kecamatan": "Kedungjati",
+            "debit": 10.0,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 6,
+            "nama": "Sendang Mliwung Wedok",
+            "desa": "Kalimaro",
+            "kecamatan": "Kedungjati",
+            "debit": 5.0,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 14,
+            "nama": "Sendang Brumbung Gajahmati",
+            "desa": "Jumo",
+            "kecamatan": "Kedungjati",
+            "debit": 5.0,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 9,
+            "nama": "Sendang Persen",
+            "desa": "Jumo",
+            "kecamatan": "Kedungjati",
+            "debit": 4.0,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 10,
+            "nama": "Sendang Brumbung Karangrandu",
+            "desa": "Jumo",
+            "kecamatan": "Kedungjati",
+            "debit": 4.0,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 11,
+            "nama": "Sendang Wowo Kebonagung",
+            "desa": "Jumo",
+            "kecamatan": "Kedungjati",
+            "debit": 4.0,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 12,
+            "nama": "Sendang Kebonagung 1",
+            "desa": "Jumo",
+            "kecamatan": "Kedungjati",
+            "debit": 3.0,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 13,
+            "nama": "Sendang Kebonagung 2",
+            "desa": "Jumo",
+            "kecamatan": "Kedungjati",
+            "debit": 2.0,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 53,
+            "nama": "Sendang Ngombak",
+            "desa": "Ngombak",
+            "kecamatan": "Kedungjati",
+            "debit": 2.0,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 54,
+            "nama": "Sendang Kedung Ori",
+            "desa": "Prigi",
+            "kecamatan": "Kedungjati",
+            "debit": 2.0,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 55,
+            "nama": "Sendang Prigi",
+            "desa": "Prigi",
+            "kecamatan": "Kedungjati",
+            "debit": 2.0,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.63162,
+          -7.17106
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "WADMKC": "Karangrayung",
+        "Status_Air": "Waspada",
+        "sumber_air": "Embung Desa & Sumur Bor",
+        "jumlah_mata_air": 15,
+        "total_debit_lt_dt": 52.5,
+        "debit_mata_air": "52,5 L/dt",
+        "kategori_debit": "Menengah",
+        "nama_mata_air": "Sendang Beruk (10 L/dt), Sendang Sumberjosari (8 L/dt)",
+        "mata_air_terkelola": 12,
+        "mata_air_belum": 3,
+        "kondisi_mata_air": "12 dari 15 titik sudah dikelola (3 belum dikelola)",
+        "desa_lokasi": "Dempel, Ketro, Pangkalan (+3 desa)",
+        "daftar_mata_air": [
+          {
+            "no": 29,
+            "nama": "Sendang Beruk",
+            "desa": "Dempel",
+            "kecamatan": "Karangrayung",
+            "debit": 10.0,
+            "peruntukan": "Air Baku, Irigasi",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 25,
+            "nama": "Sendang Sumberjosari",
+            "desa": "Sumberjosari",
+            "kecamatan": "Karangrayung",
+            "debit": 8.0,
+            "peruntukan": "Air Baku, Irigasi",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 21,
+            "nama": "Sendang Getas",
+            "desa": "Termas",
+            "kecamatan": "Karangrayung",
+            "debit": 5.0,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 26,
+            "nama": "Sendang Teleng",
+            "desa": "Termas",
+            "kecamatan": "Karangrayung",
+            "debit": 5.0,
+            "peruntukan": "Mengalir ke sungai teleng",
+            "dikelola": "Belum",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 30,
+            "nama": "Sendang Tongrubuh",
+            "desa": "Ketro",
+            "kecamatan": "Karangrayung",
+            "debit": 5.0,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 23,
+            "nama": "Sendang Ngubalan",
+            "desa": "Sumberjosari",
+            "kecamatan": "Karangrayung",
+            "debit": 4.0,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 18,
+            "nama": "Sendang Ngambak",
+            "desa": "Temurejo",
+            "kecamatan": "Karangrayung",
+            "debit": 3.0,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 22,
+            "nama": "Sendang Penganten",
+            "desa": "Termas",
+            "kecamatan": "Karangrayung",
+            "debit": 3.0,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 31,
+            "nama": "Sendang Sucen",
+            "desa": "Ketro",
+            "kecamatan": "Karangrayung",
+            "debit": 3.0,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 17,
+            "nama": "Sendang Ngrawing",
+            "desa": "Temurejo",
+            "kecamatan": "Karangrayung",
+            "debit": 2.0,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 24,
+            "nama": "Sendang Perikanan",
+            "desa": "Sumberjosari",
+            "kecamatan": "Karangrayung",
+            "debit": 2.0,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 32,
+            "nama": "Sendang Ketro",
+            "desa": "Ketro",
+            "kecamatan": "Karangrayung",
+            "debit": 2.0,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 40,
+            "nama": "Mata Air Tangkis",
+            "desa": "Pangkalan",
+            "kecamatan": "Karangrayung",
+            "debit": 0.5,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 27,
+            "nama": "Sendang Grobogan",
+            "desa": "Termas",
+            "kecamatan": "Karangrayung",
+            "debit": null,
+            "peruntukan": "-",
+            "dikelola": "Belum",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 28,
+            "nama": "Sendang Daren",
+            "desa": "Termas",
+            "kecamatan": "Karangrayung",
+            "debit": null,
+            "peruntukan": "-",
+            "dikelola": "Belum",
+            "sumber": "Mantri Pengairan"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.7667,
+          -7.14901
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "WADMKC": "Penawangan",
+        "Status_Air": "Aman",
+        "sumber_air": "Bendung Sedadi & Saluran Irigasi",
+        "jumlah_mata_air": 2,
+        "total_debit_lt_dt": 1.0,
+        "debit_mata_air": "1 L/dt",
+        "kategori_debit": "Rendah",
+        "nama_mata_air": "Mata Air Kramat (0,5 L/dt), Mata Air Bulusan (0,5 L/dt)",
+        "mata_air_terkelola": 2,
+        "mata_air_belum": 0,
+        "kondisi_mata_air": "2 dari 2 titik sudah dikelola (100% terkelola)",
+        "desa_lokasi": "Jipang, Kramat",
+        "daftar_mata_air": [
+          {
+            "no": 38,
+            "nama": "Mata Air Kramat",
+            "desa": "Kramat",
+            "kecamatan": "Penawangan",
+            "debit": 0.5,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 39,
+            "nama": "Mata Air Bulusan",
+            "desa": "Jipang",
+            "kecamatan": "Penawangan",
+            "debit": 0.5,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.83402,
+          -7.10361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "WADMKC": "Toroh",
+        "Status_Air": "Kritis",
+        "sumber_air": "Sumur Bor Dalam & PDAM",
+        "jumlah_mata_air": 0,
+        "total_debit_lt_dt": 0,
+        "debit_mata_air": "0 L/dt",
+        "kategori_debit": "Tidak Ada",
+        "nama_mata_air": "Tidak ada mata air tercatat (Bappeda SIMINFRA)",
+        "mata_air_terkelola": 0,
+        "mata_air_belum": 0,
+        "kondisi_mata_air": "Tidak terdapat titik mata air alami tercatat pada basis data SIMINFRA Bappeda",
+        "desa_lokasi": "-",
+        "daftar_mata_air": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.92886,
+          -7.15724
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "WADMKC": "Geyer",
+        "Status_Air": "Kritis",
+        "sumber_air": "Waduk Kedung Ombo & Dropping Tangki",
+        "jumlah_mata_air": 0,
+        "total_debit_lt_dt": 0,
+        "debit_mata_air": "0 L/dt",
+        "kategori_debit": "Tidak Ada",
+        "nama_mata_air": "Tidak ada mata air tercatat (Bappeda SIMINFRA)",
+        "mata_air_terkelola": 0,
+        "mata_air_belum": 0,
+        "kondisi_mata_air": "Tidak terdapat titik mata air alami tercatat pada basis data SIMINFRA Bappeda",
+        "desa_lokasi": "-",
+        "daftar_mata_air": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.93621,
+          -7.21804
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "WADMKC": "Pulokulon",
+        "Status_Air": "Waspada",
+        "sumber_air": "Sumur Resapan & Embung Komunal",
+        "jumlah_mata_air": 3,
+        "total_debit_lt_dt": 70.0,
+        "debit_mata_air": "70 L/dt",
+        "kategori_debit": "Menengah",
+        "nama_mata_air": "Balekambang (30 L/dt), Coyo (27 L/dt)",
+        "mata_air_terkelola": 3,
+        "mata_air_belum": 0,
+        "kondisi_mata_air": "3 dari 3 titik sudah dikelola (100% terkelola)",
+        "desa_lokasi": "Mlowokarangtalun",
+        "daftar_mata_air": [
+          {
+            "no": 80,
+            "nama": "Balekambang",
+            "desa": "Mlowokarangtalun",
+            "kecamatan": "Pulokulon",
+            "debit": 30.0,
+            "peruntukan": "Air Baku, Irigasi",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 74,
+            "nama": "Coyo",
+            "desa": "Mlowokarangtalun",
+            "kecamatan": "Pulokulon",
+            "debit": 27.0,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 89,
+            "nama": "Mata Air Coran",
+            "desa": "Mlowokarangtalun",
+            "kecamatan": "Pulokulon",
+            "debit": 13.0,
+            "peruntukan": "Irigasi",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.04716,
+          -7.161
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "WADMKC": "Kradenan",
+        "Status_Air": "Kritis",
+        "sumber_air": "Sumur Gali Kering & Dropping Tangki",
+        "jumlah_mata_air": 0,
+        "total_debit_lt_dt": 0,
+        "debit_mata_air": "0 L/dt",
+        "kategori_debit": "Tidak Ada",
+        "nama_mata_air": "Tidak ada mata air tercatat (Bappeda SIMINFRA)",
+        "mata_air_terkelola": 0,
+        "mata_air_belum": 0,
+        "kondisi_mata_air": "Tidak terdapat titik mata air alami tercatat pada basis data SIMINFRA Bappeda",
+        "desa_lokasi": "-",
+        "daftar_mata_air": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.12696,
+          -7.16
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "WADMKC": "Gabus",
+        "Status_Air": "Waspada",
+        "sumber_air": "Saluran Irigasi Tersier & Pompa",
+        "jumlah_mata_air": 5,
+        "total_debit_lt_dt": 111.0,
+        "debit_mata_air": "111 L/dt",
+        "kategori_debit": "Tinggi",
+        "nama_mata_air": "Sendang Temur (100 L/dt), Sendang Condrogeni (5 L/dt)",
+        "mata_air_terkelola": 5,
+        "mata_air_belum": 0,
+        "kondisi_mata_air": "5 dari 5 titik sudah dikelola (100% terkelola)",
+        "desa_lokasi": "Nglinduk, Tlogotirto",
+        "daftar_mata_air": [
+          {
+            "no": 19,
+            "nama": "Sendang Temur",
+            "desa": "Tlogotirto",
+            "kecamatan": "Gabus",
+            "debit": 100.0,
+            "peruntukan": "Air Baku, Irigasi",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 20,
+            "nama": "Sendang Condrogeni",
+            "desa": "Tlogotirto",
+            "kecamatan": "Gabus",
+            "debit": 5.0,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 49,
+            "nama": "Sendang Dukun",
+            "desa": "Nglinduk",
+            "kecamatan": "Gabus",
+            "debit": 2.0,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 50,
+            "nama": "Sendang Penganten",
+            "desa": "Nglinduk",
+            "kecamatan": "Gabus",
+            "debit": 2.0,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 51,
+            "nama": "Sendang Noto",
+            "desa": "Nglinduk",
+            "kecamatan": "Gabus",
+            "debit": 2.0,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.17932,
+          -7.1813
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "WADMKC": "Ngaringan",
+        "Status_Air": "Waspada",
+        "sumber_air": "Tandon Komunal & Sumur Bor",
+        "jumlah_mata_air": 7,
+        "total_debit_lt_dt": 488.8,
+        "debit_mata_air": "488,8 L/dt",
+        "kategori_debit": "Masif",
+        "nama_mata_air": "Jlono (171,6 L/dt), Ngaliman (149,5 L/dt)",
+        "mata_air_terkelola": 7,
+        "mata_air_belum": 0,
+        "kondisi_mata_air": "7 dari 7 titik sudah dikelola (100% terkelola)",
+        "desa_lokasi": "Sumberagung",
+        "daftar_mata_air": [
+          {
+            "no": 96,
+            "nama": "Jlono",
+            "desa": "Sumberagung",
+            "kecamatan": "Ngaringan",
+            "debit": 171.6,
+            "peruntukan": "Air Baku, Irigasi",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 97,
+            "nama": "Ngaliman",
+            "desa": "Sumberagung",
+            "kecamatan": "Ngaringan",
+            "debit": 149.5,
+            "peruntukan": "Air Baku, Irigasi",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 81,
+            "nama": "Ketek",
+            "desa": "Sumberagung",
+            "kecamatan": "Ngaringan",
+            "debit": 52.0,
+            "peruntukan": "Air Baku, Irigasi",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 92,
+            "nama": "Ngrenjah",
+            "desa": "Sumberagung",
+            "kecamatan": "Ngaringan",
+            "debit": 37.7,
+            "peruntukan": "Air Baku, Irigasi",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 91,
+            "nama": "Pakuwon Kanan",
+            "desa": "Sumberagung",
+            "kecamatan": "Ngaringan",
+            "debit": 32.5,
+            "peruntukan": "Air Baku, Irigasi",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 95,
+            "nama": "Kembang Kuning",
+            "desa": "Sumberagung",
+            "kecamatan": "Ngaringan",
+            "debit": 32.5,
+            "peruntukan": "Air Baku, Irigasi",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 88,
+            "nama": "Pancur",
+            "desa": "Sumberagung",
+            "kecamatan": "Ngaringan",
+            "debit": 13.0,
+            "peruntukan": "Air Baku, Irigasi",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.15821,
+          -7.07
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "WADMKC": "Wirosari",
+        "Status_Air": "Kritis",
+        "sumber_air": "Sumur Artesis Dalam & Dropping Tangki",
+        "jumlah_mata_air": 20,
+        "total_debit_lt_dt": 1581.6,
+        "debit_mata_air": "1.581,6 L/dt",
+        "kategori_debit": "Masif",
+        "nama_mata_air": "Sendang Ngesong (1.000 L/dt), Mata Air Mudal I (200 L/dt)",
+        "mata_air_terkelola": 20,
+        "mata_air_belum": 0,
+        "kondisi_mata_air": "20 dari 20 titik sudah dikelola (100% terkelola)",
+        "desa_lokasi": "Dokoro, Karangasem, Mojorebo (+3 desa)",
+        "daftar_mata_air": [
+          {
+            "no": 45,
+            "nama": "Sendang Ngesong",
+            "desa": "Karangasem",
+            "kecamatan": "Wirosari",
+            "debit": 1000.0,
+            "peruntukan": "Air Baku, Irigasi",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 46,
+            "nama": "Mata Air Mudal I",
+            "desa": "Karangasem",
+            "kecamatan": "Wirosari",
+            "debit": 200.0,
+            "peruntukan": "Air Baku, Irigasi",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 68,
+            "nama": "Blimbing",
+            "desa": "Dokoro",
+            "kecamatan": "Wirosari",
+            "debit": 65.0,
+            "peruntukan": "-",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 70,
+            "nama": "Brubulan",
+            "desa": "Karangasem",
+            "kecamatan": "Wirosari",
+            "debit": 52.0,
+            "peruntukan": "-",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 93,
+            "nama": "Gading",
+            "desa": "Tambakselo",
+            "kecamatan": "Wirosari",
+            "debit": 39.0,
+            "peruntukan": "Air Baku, Irigasi",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 82,
+            "nama": "Genggeng Geneng",
+            "desa": "Karangasem",
+            "kecamatan": "Wirosari",
+            "debit": 32.5,
+            "peruntukan": "Air Baku, Irigasi",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 69,
+            "nama": "Brongkah",
+            "desa": "Karangasem",
+            "kecamatan": "Wirosari",
+            "debit": 29.9,
+            "peruntukan": "-",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 75,
+            "nama": "Dokoro",
+            "desa": "Dokoro",
+            "kecamatan": "Wirosari",
+            "debit": 27.0,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 71,
+            "nama": "Buduran",
+            "desa": "Karangasem",
+            "kecamatan": "Wirosari",
+            "debit": 26.0,
+            "peruntukan": "-",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 94,
+            "nama": "Pakuwon Kiri",
+            "desa": "Tambakselo",
+            "kecamatan": "Wirosari",
+            "debit": 26.0,
+            "peruntukan": "Air Baku, Irigasi",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 79,
+            "nama": "Gempol",
+            "desa": "Mojorebo",
+            "kecamatan": "Wirosari",
+            "debit": 16.9,
+            "peruntukan": "Air Baku, Irigasi",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 86,
+            "nama": "Mulyo",
+            "desa": "Mojorebo",
+            "kecamatan": "Wirosari",
+            "debit": 16.5,
+            "peruntukan": "Air Baku, Irigasi",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 66,
+            "nama": "Anggil-anggil",
+            "desa": "Dokoro",
+            "kecamatan": "Wirosari",
+            "debit": 13.0,
+            "peruntukan": "-",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 87,
+            "nama": "Pucung",
+            "desa": "Dokoro",
+            "kecamatan": "Wirosari",
+            "debit": 13.0,
+            "peruntukan": "Air Baku, Irigasi",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 98,
+            "nama": "Mojorebo",
+            "desa": "Mojorebo",
+            "kecamatan": "Wirosari",
+            "debit": 10.4,
+            "peruntukan": "Air Baku, Irigasi",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 62,
+            "nama": "Mata Air Beni",
+            "desa": "Tanjungrejo",
+            "kecamatan": "Wirosari",
+            "debit": 6.5,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 84,
+            "nama": "Jambe",
+            "desa": "Tegalrejo",
+            "kecamatan": "Wirosari",
+            "debit": 3.9,
+            "peruntukan": "Air Baku, Irigasi",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 47,
+            "nama": "Sendang Waru",
+            "desa": "Karangasem",
+            "kecamatan": "Wirosari",
+            "debit": 2.0,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 48,
+            "nama": "Sendang Geneng",
+            "desa": "Karangasem",
+            "kecamatan": "Wirosari",
+            "debit": 2.0,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 63,
+            "nama": "Sendang Boyo",
+            "desa": "Karangasem",
+            "kecamatan": "Wirosari",
+            "debit": 0.0,
+            "peruntukan": "-",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.08548,
+          -7.05864
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "WADMKC": "Tawangharjo",
+        "Status_Air": "Kritis",
+        "sumber_air": "Tandon Lereng Kendeng & Mata Air",
+        "jumlah_mata_air": 9,
+        "total_debit_lt_dt": 365.2,
+        "debit_mata_air": "365,2 L/dt",
+        "kategori_debit": "Masif",
+        "nama_mata_air": "Mata Air Widuri (109,2 L/dt), Tapan Blabag (71,5 L/dt)",
+        "mata_air_terkelola": 9,
+        "mata_air_belum": 0,
+        "kondisi_mata_air": "9 dari 9 titik sudah dikelola (100% terkelola)",
+        "desa_lokasi": "Godan, Kemaduhbatur, Plosorejo",
+        "daftar_mata_air": [
+          {
+            "no": 64,
+            "nama": "Mata Air Widuri",
+            "desa": "Kemaduhbatur",
+            "kecamatan": "Tawangharjo",
+            "debit": 109.2,
+            "peruntukan": "-",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 77,
+            "nama": "Tapan Blabag",
+            "desa": "Kemaduhbatur",
+            "kecamatan": "Tawangharjo",
+            "debit": 71.5,
+            "peruntukan": "Air Baku, Irigasi",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 83,
+            "nama": "Godan",
+            "desa": "Godan",
+            "kecamatan": "Tawangharjo",
+            "debit": 64.0,
+            "peruntukan": "Air Baku, Irigasi",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 85,
+            "nama": "Madoh",
+            "desa": "Kemaduhbatur",
+            "kecamatan": "Tawangharjo",
+            "debit": 32.5,
+            "peruntukan": "Air Baku, Irigasi",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 99,
+            "nama": "Gedong",
+            "desa": "Kemaduhbatur",
+            "kecamatan": "Tawangharjo",
+            "debit": 32.5,
+            "peruntukan": "Air Baku, Irigasi",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 72,
+            "nama": "Candi",
+            "desa": "Plosorejo",
+            "kecamatan": "Tawangharjo",
+            "debit": 19.5,
+            "peruntukan": "-",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 73,
+            "nama": "Carikan",
+            "desa": "Kemaduhbatur",
+            "kecamatan": "Tawangharjo",
+            "debit": 13.0,
+            "peruntukan": "-",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 90,
+            "nama": "Garengan",
+            "desa": "Kemaduhbatur",
+            "kecamatan": "Tawangharjo",
+            "debit": 13.0,
+            "peruntukan": "Air Baku, Irigasi",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 65,
+            "nama": "Mata Air Sendang Mundu",
+            "desa": "Kemaduhbatur",
+            "kecamatan": "Tawangharjo",
+            "debit": 10.0,
+            "peruntukan": "-",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.00017,
+          -7.05454
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "WADMKC": "Grobogan",
+        "Status_Air": "Kritis",
+        "sumber_air": "PDAM Purwa Aksara & Dropping Tangki",
+        "jumlah_mata_air": 7,
+        "total_debit_lt_dt": 92.0,
+        "debit_mata_air": "92 L/dt",
+        "kategori_debit": "Menengah",
+        "nama_mata_air": "Pondok Sendang Sirah (27 L/dt), Sendang Sedayu (27 L/dt)",
+        "mata_air_terkelola": 7,
+        "mata_air_belum": 0,
+        "kondisi_mata_air": "7 dari 7 titik sudah dikelola (100% terkelola)",
+        "desa_lokasi": "Lebengjumuk, Sedayu, Sumber Jatipohon",
+        "daftar_mata_air": [
+          {
+            "no": 56,
+            "nama": "Pondok Sendang Sirah",
+            "desa": "Sumber Jatipohon",
+            "kecamatan": "Grobogan",
+            "debit": 27.0,
+            "peruntukan": "Air Baku, Irigasi",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 57,
+            "nama": "Sendang Sedayu",
+            "desa": "Sedayu",
+            "kecamatan": "Grobogan",
+            "debit": 27.0,
+            "peruntukan": "Air Baku, Irigasi",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 61,
+            "nama": "Sendang Sadang",
+            "desa": "Lebengjumuk",
+            "kecamatan": "Grobogan",
+            "debit": 24.0,
+            "peruntukan": "Air Baku, Irigasi",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 59,
+            "nama": "Sendang Bilong Sandi",
+            "desa": "Sedayu",
+            "kecamatan": "Grobogan",
+            "debit": 10.0,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Tokoh Masyarakat"
+          },
+          {
+            "no": 58,
+            "nama": "Sendang Lanang",
+            "desa": "Sedayu",
+            "kecamatan": "Grobogan",
+            "debit": 2.0,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Tokoh Masyarakat"
+          },
+          {
+            "no": 60,
+            "nama": "Sendang Lanang Sandi",
+            "desa": "Sedayu",
+            "kecamatan": "Grobogan",
+            "debit": 2.0,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 76,
+            "nama": "Watusong",
+            "desa": "Sedayu",
+            "kecamatan": "Grobogan",
+            "debit": 0.0,
+            "peruntukan": "Air Baku, Irigasi",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.94843,
+          -7.0305
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "WADMKC": "Purwodadi",
+        "Status_Air": "Kritis",
+        "sumber_air": "PDAM Perpipaan & Posko Tangki BPBD",
+        "jumlah_mata_air": 0,
+        "total_debit_lt_dt": 0,
+        "debit_mata_air": "0 L/dt",
+        "kategori_debit": "Tidak Ada",
+        "nama_mata_air": "Tidak ada mata air tercatat (Bappeda SIMINFRA)",
+        "mata_air_terkelola": 0,
+        "mata_air_belum": 0,
+        "kondisi_mata_air": "Tidak terdapat titik mata air alami tercatat pada basis data SIMINFRA Bappeda",
+        "desa_lokasi": "-",
+        "daftar_mata_air": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.92264,
+          -7.09869
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "WADMKC": "Brati",
+        "Status_Air": "Aman",
+        "sumber_air": "Mata Air Alami Perbukitan Utara",
+        "jumlah_mata_air": 5,
+        "total_debit_lt_dt": 113.0,
+        "debit_mata_air": "113 L/dt",
+        "kategori_debit": "Tinggi",
+        "nama_mata_air": "Sendang Guwo Sinawah (100 L/dt), Sendang Wadang (4 L/dt)",
+        "mata_air_terkelola": 5,
+        "mata_air_belum": 0,
+        "kondisi_mata_air": "5 dari 5 titik sudah dikelola (100% terkelola)",
+        "desa_lokasi": "Katekan, Kronggen",
+        "daftar_mata_air": [
+          {
+            "no": 41,
+            "nama": "Sendang Guwo Sinawah",
+            "desa": "Kronggen",
+            "kecamatan": "Brati",
+            "debit": 100.0,
+            "peruntukan": "Air Baku, Irigasi",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 33,
+            "nama": "Sendang Wadang",
+            "desa": "Katekan",
+            "kecamatan": "Brati",
+            "debit": 4.0,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 34,
+            "nama": "Sendang Ngreceh",
+            "desa": "Katekan",
+            "kecamatan": "Brati",
+            "debit": 4.0,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 35,
+            "nama": "Kalitengah",
+            "desa": "Katekan",
+            "kecamatan": "Brati",
+            "debit": 3.0,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 36,
+            "nama": "Ngimprak",
+            "desa": "Katekan",
+            "kecamatan": "Brati",
+            "debit": 2.0,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.89079,
+          -7.03343
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "WADMKC": "Klambu",
+        "Status_Air": "Waspada",
+        "sumber_air": "Waduk Klambu & Kali Serang",
+        "jumlah_mata_air": 5,
+        "total_debit_lt_dt": 428.3,
+        "debit_mata_air": "428,3 L/dt",
+        "kategori_debit": "Masif",
+        "nama_mata_air": "Sendang Keongan (200 L/dt), Mata Air Selojari (100 L/dt)",
+        "mata_air_terkelola": 5,
+        "mata_air_belum": 0,
+        "kondisi_mata_air": "5 dari 5 titik sudah dikelola (100% terkelola)",
+        "desa_lokasi": "Penganten, Selojari, Taruman",
+        "daftar_mata_air": [
+          {
+            "no": 44,
+            "nama": "Sendang Keongan",
+            "desa": "Penganten",
+            "kecamatan": "Klambu",
+            "debit": 200.0,
+            "peruntukan": "Air Baku, Irigasi",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 42,
+            "nama": "Mata Air Selojari",
+            "desa": "Selojari",
+            "kecamatan": "Klambu",
+            "debit": 100.0,
+            "peruntukan": "Air Baku, Irigasi",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 43,
+            "nama": "Mata Air Gedangan",
+            "desa": "Penganten",
+            "kecamatan": "Klambu",
+            "debit": 75.0,
+            "peruntukan": "Air Baku, Irigasi",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 67,
+            "nama": "Batang",
+            "desa": "Taruman",
+            "kecamatan": "Klambu",
+            "debit": 39.0,
+            "peruntukan": "-",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 78,
+            "nama": "Sucen",
+            "desa": "Taruman",
+            "kecamatan": "Klambu",
+            "debit": 14.3,
+            "peruntukan": "Air Baku, Irigasi",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.81195,
+          -7.00695
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "WADMKC": "Godong",
+        "Status_Air": "Aman",
+        "sumber_air": "Saluran Induk Kali Tuntang",
+        "jumlah_mata_air": 1,
+        "total_debit_lt_dt": 2.0,
+        "debit_mata_air": "2 L/dt",
+        "kategori_debit": "Rendah",
+        "nama_mata_air": "Mata Air Guyangan (2 L/dt)",
+        "mata_air_terkelola": 1,
+        "mata_air_belum": 0,
+        "kondisi_mata_air": "1 dari 1 titik sudah dikelola (100% terkelola)",
+        "desa_lokasi": "Guyangan",
+        "daftar_mata_air": [
+          {
+            "no": 37,
+            "nama": "Mata Air Guyangan",
+            "desa": "Guyangan",
+            "kecamatan": "Godong",
+            "debit": 2.0,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.76978,
+          -7.05501
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "WADMKC": "Gubug",
+        "Status_Air": "Waspada",
+        "sumber_air": "Aliran Kali Tuntang & Pompa Sekunder",
+        "jumlah_mata_air": 0,
+        "total_debit_lt_dt": 0,
+        "debit_mata_air": "0 L/dt",
+        "kategori_debit": "Tidak Ada",
+        "nama_mata_air": "Tidak ada mata air tercatat (Bappeda SIMINFRA)",
+        "mata_air_terkelola": 0,
+        "mata_air_belum": 0,
+        "kondisi_mata_air": "Tidak terdapat titik mata air alami tercatat pada basis data SIMINFRA Bappeda",
+        "desa_lokasi": "-",
+        "daftar_mata_air": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.67772,
+          -7.07093
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "WADMKC": "Tegowanu",
+        "Status_Air": "Aman",
+        "sumber_air": "Embung Konservasi & Mata Air Aluvial",
+        "jumlah_mata_air": 0,
+        "total_debit_lt_dt": 0,
+        "debit_mata_air": "0 L/dt",
+        "kategori_debit": "Tidak Ada",
+        "nama_mata_air": "Tidak ada mata air tercatat (Bappeda SIMINFRA)",
+        "mata_air_terkelola": 0,
+        "mata_air_belum": 0,
+        "kondisi_mata_air": "Tidak terdapat titik mata air alami tercatat pada basis data SIMINFRA Bappeda",
+        "desa_lokasi": "-",
+        "daftar_mata_air": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.62302,
+          -7.04379
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "WADMKC": "Tanggungharjo",
+        "Status_Air": "Waspada",
+        "sumber_air": "Tandon Air Desa & Sumur Bor Dangkal",
+        "jumlah_mata_air": 9,
+        "total_debit_lt_dt": 81.0,
+        "debit_mata_air": "81 L/dt",
+        "kategori_debit": "Menengah",
+        "nama_mata_air": "Mudal (30 L/dt), Sendang Sari (20 L/dt)",
+        "mata_air_terkelola": 9,
+        "mata_air_belum": 0,
+        "kondisi_mata_air": "9 dari 9 titik sudah dikelola (100% terkelola)",
+        "desa_lokasi": "Kapung, Mrisi, Ngambakrejo (+2 desa)",
+        "daftar_mata_air": [
+          {
+            "no": 1,
+            "nama": "Mudal",
+            "desa": "Sugihmanik",
+            "kecamatan": "Tanggungharjo",
+            "debit": 30.0,
+            "peruntukan": "Air Baku, Irigasi",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 8,
+            "nama": "Sendang Sari",
+            "desa": "Tanggungharjo",
+            "kecamatan": "Tanggungharjo",
+            "debit": 20.0,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 2,
+            "nama": "Sendang Gede",
+            "desa": "Mrisi",
+            "kecamatan": "Tanggungharjo",
+            "debit": 10.0,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 3,
+            "nama": "Sendang Werot",
+            "desa": "Mrisi",
+            "kecamatan": "Tanggungharjo",
+            "debit": 5.0,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 4,
+            "nama": "Sendang Lho",
+            "desa": "Mrisi",
+            "kecamatan": "Tanggungharjo",
+            "debit": 5.0,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 7,
+            "nama": "Joko Towo",
+            "desa": "Tanggungharjo",
+            "kecamatan": "Tanggungharjo",
+            "debit": 5.0,
+            "peruntukan": "Air Baku, Irigasi",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 15,
+            "nama": "Sendang Es",
+            "desa": "Ngambakrejo",
+            "kecamatan": "Tanggungharjo",
+            "debit": 2.0,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 16,
+            "nama": "Sendang Muraren",
+            "desa": "Ngambakrejo",
+            "kecamatan": "Tanggungharjo",
+            "debit": 2.0,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          },
+          {
+            "no": 52,
+            "nama": "Sendang Kapung",
+            "desa": "Kapung",
+            "kecamatan": "Tanggungharjo",
+            "debit": 2.0,
+            "peruntukan": "Air Baku",
+            "dikelola": "Sudah",
+            "sumber": "Mantri Pengairan"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.61653,
+          -7.10506
+        ]
+      }
+    }
+  ]
+}

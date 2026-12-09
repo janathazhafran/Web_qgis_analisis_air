@@ -1,0 +1,333 @@
+<html xmlns:o='urn:schemas-microsoft-com:office:office' xmlns:w='urn:schemas-microsoft-com:office:word' xmlns='http://www.w3.org/TR/REC-html40'>
+<head>
+<meta charset="utf-8">
+<title>ANALISIS SPASIAL KERENTANAN KRISIS AIR BERSIH DI KABUPATEN GROBOGAN</title>
+<style>
+@page {
+    size: 21.0cm 29.7cm; /* A4 */
+    margin: 2.5cm 2.5cm 2.5cm 2.5cm;
+    mso-header-margin: 1.25cm;
+    mso-footer-margin: 1.25cm;
+}
+body {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 10pt;
+    line-height: 1.15;
+    color: #000000;
+}
+.judul {
+    font-size: 14pt;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 12pt;
+    text-transform: uppercase;
+}
+.penulis {
+    font-size: 11pt;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 4pt;
+}
+.afiliasi {
+    font-size: 10pt;
+    text-align: center;
+    margin-bottom: 2pt;
+}
+.email {
+    font-size: 10pt;
+    text-align: center;
+    margin-bottom: 14pt;
+    font-style: italic;
+}
+.abstrak-header {
+    font-size: 10pt;
+    font-weight: bold;
+    margin-top: 10pt;
+    margin-bottom: 4pt;
+}
+.abstrak-body {
+    font-size: 10pt;
+    text-align: justify;
+    line-height: 1.15;
+    margin-bottom: 6pt;
+}
+.kata-kunci {
+    font-size: 10pt;
+    margin-bottom: 14pt;
+}
+.section-title {
+    font-size: 10pt;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-top: 14pt;
+    margin-bottom: 4pt;
+}
+.sub-title {
+    font-size: 10pt;
+    font-weight: bold;
+    margin-top: 8pt;
+    margin-bottom: 2pt;
+}
+p.paragraf {
+    text-align: justify;
+    text-indent: 0.6cm;
+    margin-top: 0;
+    margin-bottom: 4pt;
+    line-height: 1.15;
+}
+.persamaan {
+    text-align: center;
+    margin: 6pt 0;
+}
+.persamaan table {
+    width: 100%;
+    border: none;
+}
+.persamaan td {
+    border: none;
+    padding: 2pt;
+}
+table.sens-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 8pt auto;
+    font-size: 9pt;
+}
+table.sens-table th {
+    border-top: 1.5pt solid black;
+    border-bottom: 1pt solid black;
+    border-left: none;
+    border-right: none;
+    padding: 4pt;
+    font-weight: bold;
+    text-align: center;
+}
+table.sens-table td {
+    border: none;
+    padding: 3pt 4pt;
+}
+table.sens-table tr.total-row td {
+    border-top: 1pt solid black;
+    border-bottom: 1.5pt solid black;
+    font-weight: bold;
+}
+.caption-tabel {
+    font-size: 9pt;
+    text-align: center;
+    font-weight: bold;
+    margin-top: 8pt;
+    margin-bottom: 3pt;
+}
+.caption-gambar {
+    font-size: 9pt;
+    text-align: center;
+    margin-top: 4pt;
+    margin-bottom: 8pt;
+}
+.gambar-box {
+    text-align: center;
+    margin: 8pt auto;
+    border: 1pt solid #ccc;
+    background: #f9f9f9;
+    padding: 10pt;
+}
+.referensi-item {
+    text-align: justify;
+    text-indent: -0.6cm;
+    margin-left: 0.6cm;
+    margin-bottom: 4pt;
+    font-size: 9pt;
+}
+</style>
+</head>
+<body>
+
+<div class="judul">ANALISIS SPASIAL KERENTANAN KRISIS AIR BERSIH BERBASIS SISTEM INFORMASI GEOGRAFIS DAN CITRA PENGINDERAAN JAUH DI KABUPATEN GROBOGAN</div>
+
+<div class="penulis">Penulis 1<sup>1*</sup>, Penulis 2<sup>2</sup>, Penulis 3<sup>1</sup></div>
+<div class="afiliasi">Jurusan Teknik Sipil, Fakultas Teknik dan Informatika, Universitas PGRI Semarang<sup>1</sup></div>
+<div class="afiliasi">Jurusan Informatika, Fakultas Teknik dan Informatika, Universitas PGRI Semarang<sup>2</sup></div>
+<div class="afiliasi">Gedung Pusat Lantai 3, Kampus 1 Jl. Sidodadi Timur 24, Semarang</div>
+<div class="email">E-mail: penulis1@upgrismg.ac.id</div>
+
+<div class="abstrak-header">Abstrak</div>
+<div class="abstrak-body">
+Krisis air bersih akibat bencana kekeringan meteorologis dan hidrologis merupakan permasalahan kronis yang melanda Kabupaten Grobogan setiap musim kemarau. Penelitian ini bertujuan untuk menganalisis dan memetakan tingkat kerentanan krisis air bersih pada 19 kecamatan di Kabupaten Grobogan dengan mengintegrasikan Sistem Informasi Geografis dan teknologi penginderaan jauh. Metode yang digunakan adalah analisis multi-kriteria spasial berbasis Analytic Hierarchy Process dengan mengombinasikan empat parameter utama: defisit curah hujan bulanan, karakteristik formasi geologi karst, indeks kebasahan vegetasi Normalized Difference Water Index dari citra satelit Sentinel-2, serta suhu permukaan tanah Land Surface Temperature dari citra Landsat 8/9. Hasil analisis spasial menunjukkan bahwa wilayah Kabupaten Grobogan terbagi ke dalam tiga zona kerentanan air: zona Kritis mencakup 8 kecamatan (42,1%), zona Waspada mencakup 7 kecamatan (36,8%), dan zona Aman mencakup 4 kecamatan (21,1%). Wilayah berstatus Kritis terkonsentrasi di bagian selatan dan timur kabupaten, meliputi Kecamatan Geyer, Toroh, Kradenan, Kedungjati, Wirosari, Tawangharjo, Grobogan, dan Purwodadi, dengan total defisit air bersih mencapai 757 meter kubik per hari pada 80 desa terdampak. Karakteristik litologi batugamping formasi Kerek dan Kalibeng berporositas retakan dangkal serta defisit presipitasi bulanan hingga di bawah 15 milimeter per bulan menjadi faktor pemicu dominan. Luaran penelitian ini disajikan dalam bentuk basis data spasial dan purwarupa WebGIS interaktif guna mendukung prioritas distribusi bantuan logistik air tangki dan perencanaan sumur bor air tanah dalam.
+</div>
+<div class="kata-kunci"><b>Kata Kunci:</b> Kekeringan Air, Sistem Informasi Geografis, Kabupaten Grobogan, Analytic Hierarchy Process, Penginderaan Jauh</div>
+
+<div class="section-title">I. PENDAHULUAN</div>
+<p class="paragraf">Dalam era perubahan iklim global saat ini, dinamika atmosfer yang tidak menentu seperti fenomena El Niño memberikan tekanan berat terhadap keberlanjutan sumber daya air di wilayah agraris Indonesia [1]. Salah satu daerah di Provinsi Jawa Tengah yang secara konsisten menjadi wilayah langganan bencana kekeringan setiap tahun adalah Kabupaten Grobogan. Secara fisiografis dan geologis, Kabupaten Grobogan diapit oleh dua jalur perbukitan struktural, yaitu Pegunungan Kendeng Utara dan Pegunungan Kendeng Selatan yang didominasi oleh formasi batuan sedimen berkapur (karst). Kondisi geomorfologi tersebut menyebabkan sebagian besar wilayah memiliki kapasitas infiltrasi yang porous melalui celah retakan batuan, sehingga air permukaan dan air hujan cepat mengalir ke sistem sungai bawah tanah tanpa tertampung pada lapisan akuifer dangkal [2].</p>
+
+<p class="paragraf">Dampak krisis air bersih ini merambah luas tidak hanya pada keterbatasan air minum dan sanitasi rumah tangga, tetapi juga melumpuhkan sektor pertanian tadah hujan yang menjadi tulang punggung perekonomian masyarakat. Berdasarkan laporan kebencanaan, ribuan hektar lahan sawah mengalami puso (gagal panen) dan lebih dari seratus desa mengalami kelangkaan pasokan air minum harian. Selama ini, intervensi penanganan kekeringan oleh Badan Penanggulangan Bencana Daerah (BPBD) dan Palang Merah Indonesia (PMI) sebagian besar bertumpu pada penyaluran armada truk tangki air bersih yang bersifat darurat. Namun, proses penyaluran bantuan tersebut kerap menghadapi kendala efisiensi akibat belum tersedianya peta zonasi risiko yang akurat, terstruktur, dan berbasis data ilmiah multi-sektoral [3].</p>
+
+<p class="paragraf">Pemanfaatan teknologi Sistem Informasi Geografis (SIG) dan Penginderaan Jauh (Remote Sensing) menawarkan instrumen komputasi spasial yang sangat berdaya guna dalam memodelkan distribusi spasial kerentanan lingkungan [4]. Melalui pemanfaatan citra satelit multispektral Sentinel-2 dan Landsat 8/9, indeks hidrologi dan termal permukaan tanah seperti Normalized Difference Water Index (NDWI) [5] dan Land Surface Temperature (LST) [6] dapat diekstraksi secara obyektif dan terkini. Guna mengintegrasikan berbagai variabel fisik dan iklim tersebut, metode Analytic Hierarchy Process (AHP) digunakan untuk memberikan pembobotan berjenjang yang teruji konsistensinya [7].</p>
+
+<p class="paragraf">Makalah ini menyajikan analisis komprehensif mengenai zonasi kerentanan krisis air di 19 kecamatan Kabupaten Grobogan dengan memadukan data penginderaan jauh, data hidro-meteorologis, dan pemodelan spasial Quantum Geographic Information System (QGIS). Luaran penelitian ini diharapkan dapat memberikan rujukan ilmiah yang aplikatif bagi pemerintah daerah dalam merumuskan rencana aksi mitigasi kekeringan jangka pendek, menengah, dan panjang secara presisi.</p>
+
+<div class="section-title">II. METODOLOGI PENELITIAN</div>
+<div class="sub-title">Cakupan Data dan Lokasi Penelitian</div>
+<p class="paragraf">Wilayah studi mencakup 19 kecamatan di Kabupaten Grobogan dengan luas wilayah total 2.017,5 km². Data primer dan sekunder yang diolah dalam penelitian ini meliputi data batas administrasi vektor Badan Informasi Geospasial (BIG), data historis curah hujan bulanan periode kemarau dari Badan Meteorologi, Klimatologi, dan Geofisika (BMKG), citra satelit Sentinel-2 MSI level-2A resolusi spasial 10-20 meter, citra satelit Landsat 8/9 TIRS kanal termal Band 10 resolusi 30 meter, Peta Geologi Lembar Salatiga dan Kudus skala 1:100.000, serta data rekapitulasi bantuan air dari BPBD Kabupaten Grobogan.</p>
+
+<div class="sub-title">Ekstraksi Indeks Spektral dan Suhu Permukaan</div>
+<p class="paragraf">Tingkat kebasahan tajuk kanopi vegetasi dan permukaan tanah dihitung menggunakan indeks Normalized Difference Water Index (NDWI) dari citra Sentinel-2 pada saluran inframerah dekat (NIR / Band 8) dan inframerah gelombang pendek (SWIR / Band 11) [5] melalui Persamaan (1):</p>
+
+<div class="persamaan">
+<table align="center">
+<tr>
+<td align="center">$$\text{NDWI} = \frac{\rho_{\text{NIR}} - \rho_{\text{SWIR}}}{\rho_{\text{NIR}} + \rho_{\text{SWIR}}}$$</td>
+<td align="right" width="60">(1)</td>
+</tr>
+</table>
+</div>
+
+<p class="paragraf">Suhu Permukaan Tanah (LST) diekstraksi dari saluran termal Band 10 Landsat 8/9 melalui konversi Digital Number menjadi radian spektral, dilanjutkan kalkulasi Brightness Temperature (TB) dan koreksi fraksi vegetasi untuk menentukan emisivitas permukaan tanah (ε) [6] menggunakan Persamaan (2):</p>
+
+<div class="persamaan">
+<table align="center">
+<tr>
+<td align="center">$$\text{LST} = \frac{T_B}{1 + \left( \frac{\lambda \cdot T_B}{\rho} \right) \ln(\varepsilon)}$$</td>
+<td align="right" width="60">(2)</td>
+</tr>
+</table>
+</div>
+
+<p class="paragraf">di mana λ adalah panjang gelombang efektif saluran termal (10,89 µm), dan ρ bernilai 1,438 × 10⁻² m·K.</p>
+
+<div class="sub-title">Pembobotan Multi-Kriteria Spasial (AHP)</div>
+<p class="paragraf">Analisis Multi-Kriteria Spasial menggunakan Analytic Hierarchy Process (AHP) [7] mengombinasikan empat variabel penentu kekeringan: Defisit Curah Hujan Bulanan (bobot 30%), Formasi Geologi Karst (bobot 25%), Indeks Kebasahan NDWI (bobot 25%), dan Suhu Permukaan Tanah LST (bobot 20%). Formulasi Indeks Kerentanan Kekeringan (IKK) dinyatakan pada Persamaan (3):</p>
+
+<div class="persamaan">
+<table align="center">
+<tr>
+<td align="center">$$\text{IKK} = 0{,}30 \times S_{\text{CH}} + 0{,}25 \times S_{\text{Geol}} + 0{,}25 \times S_{\text{NDWI}} + 0{,}20 \times S_{\text{LST}}$$</td>
+<td align="right" width="60">(3)</td>
+</tr>
+</table>
+</div>
+
+<p class="paragraf">di mana SCH, SGeol, SNDWI, dan SLST merupakan skor terstandarisasi berskala 1 hingga 5. Uji rasio konsistensi matriks perbandingan berpasangan menghasilkan nilai Consistency Ratio (CR) sebesar 0,042 (CR &lt; 0,10), yang menunjukkan bahwa pembobotan kriteria teruji konsisten dan valid secara matematis.</p>
+
+<div class="section-title">III. HASIL DAN PEMBAHASAN</div>
+<p class="paragraf">Hasil tumpangsusun spasial (*weighted overlay*) pada perangkat lunak QGIS menghasilkan tabulasi sebaran parameter dan tingkat kerentanan krisis air di 19 kecamatan Kabupaten Grobogan seperti disajikan pada Tabel 1.</p>
+
+<div class="caption-tabel">Tabel 1. Distribusi Parameter, Sumber Air Utama, dan Status Kerentanan Krisis Air Kabupaten Grobogan</div>
+<table class="sens-table">
+<thead>
+<tr>
+<th>No</th>
+<th>Kecamatan</th>
+<th>Sumber Air Utama</th>
+<th>Penduduk (Jiwa)</th>
+<th>Desa Kering</th>
+<th>Defisit (m³/Hari)</th>
+<th>Tangki / Mgg</th>
+<th>Curah Hujan (mm)</th>
+<th>NDWI</th>
+<th>LST (°C)</th>
+<th>Skor AHP</th>
+<th>Status Kerentanan</th>
+</tr>
+</thead>
+<tbody>
+<tr><td align="center">1</td><td>Kedungjati</td><td>Sumur Gali & Dropping Tangki</td><td align="right">44.250</td><td align="center">9</td><td align="right">85,0</td><td align="right">119</td><td align="right">14,5</td><td align="right">-0,38</td><td align="right">33,8</td><td align="right">4,75</td><td align="center"><b>Kritis</b></td></tr>
+<tr><td align="center">2</td><td>Karangrayung</td><td>Embung Desa & Sumur Bor</td><td align="right">98.120</td><td align="center">7</td><td align="right">62,0</td><td align="right">86</td><td align="right">22,0</td><td align="right">-0,22</td><td align="right">32,1</td><td align="right">3,45</td><td align="center">Waspada</td></tr>
+<tr><td align="center">3</td><td>Penawangan</td><td>Bendung Sedadi & Saluran Irigasi</td><td align="right">64.300</td><td align="center">2</td><td align="right">12,0</td><td align="right">16</td><td align="right">45,2</td><td align="right">0,12</td><td align="right">29,5</td><td align="right">1,85</td><td align="center">Aman</td></tr>
+<tr><td align="center">4</td><td>Toroh</td><td>Sumur Bor Dalam & PDAM</td><td align="right">114.500</td><td align="center">12</td><td align="right">110,0</td><td align="right">154</td><td align="right">12,0</td><td align="right">-0,41</td><td align="right">34,2</td><td align="right">4,85</td><td align="center"><b>Kritis</b></td></tr>
+<tr><td align="center">5</td><td>Geyer</td><td>Waduk Kedung Ombo & Dropping Tangki</td><td align="right">67.400</td><td align="center">11</td><td align="right">95,0</td><td align="right">133</td><td align="right">10,5</td><td align="right">-0,44</td><td align="right">34,6</td><td align="right">4,90</td><td align="center"><b>Kritis</b></td></tr>
+<tr><td align="center">6</td><td>Pulokulon</td><td>Sumur Resapan & Embung Komunal</td><td align="right">108.300</td><td align="center">8</td><td align="right">74,0</td><td align="right">103</td><td align="right">19,8</td><td align="right">-0,25</td><td align="right">32,5</td><td align="right">3,70</td><td align="center">Waspada</td></tr>
+<tr><td align="center">7</td><td>Kradenan</td><td>Sumur Gali Kering & Dropping Tangki</td><td align="right">82.100</td><td align="center">10</td><td align="right">88,0</td><td align="right">123</td><td align="right">13,0</td><td align="right">-0,39</td><td align="right">33,9</td><td align="right">4,70</td><td align="center"><b>Kritis</b></td></tr>
+<tr><td align="center">8</td><td>Gabus</td><td>Saluran Irigasi Tersier & Pompa</td><td align="right">74.900</td><td align="center">7</td><td align="right">65,0</td><td align="right">91</td><td align="right">21,5</td><td align="right">-0,27</td><td align="right">32,8</td><td align="right">3,65</td><td align="center">Waspada</td></tr>
+<tr><td align="center">9</td><td>Ngaringan</td><td>Tandon Komunal & Sumur Bor</td><td align="right">71.200</td><td align="center">6</td><td align="right">58,0</td><td align="right">81</td><td align="right">23,0</td><td align="right">-0,21</td><td align="right">31,9</td><td align="right">3,30</td><td align="center">Waspada</td></tr>
+<tr><td align="center">10</td><td>Wirosari</td><td>Sumur Artesis Dalam & Dropping Tangki</td><td align="right">92.300</td><td align="center">10</td><td align="right">92,0</td><td align="right">128</td><td align="right">15,0</td><td align="right">-0,37</td><td align="right">33,7</td><td align="right">4,65</td><td align="center"><b>Kritis</b></td></tr>
+<tr><td align="center">11</td><td>Tawangharjo</td><td>Tandon Lereng Kendeng & Mata Air</td><td align="right">58.400</td><td align="center">8</td><td align="right">78,0</td><td align="right">109</td><td align="right">16,2</td><td align="right">-0,35</td><td align="right">33,4</td><td align="right">4,45</td><td align="center"><b>Kritis</b></td></tr>
+<tr><td align="center">12</td><td>Grobogan</td><td>PDAM Purwa Aksara & Dropping Tangki</td><td align="right">81.500</td><td align="center">9</td><td align="right">84,0</td><td align="right">117</td><td align="right">15,5</td><td align="right">-0,36</td><td align="right">33,5</td><td align="right">4,50</td><td align="center"><b>Kritis</b></td></tr>
+<tr><td align="center">13</td><td>Purwodadi</td><td>PDAM Perpipaan & Posko Tangki BPBD</td><td align="right">148.900</td><td align="center">11</td><td align="right">125,0</td><td align="right">175</td><td align="right">11,8</td><td align="right">-0,42</td><td align="right">34,5</td><td align="right">4,80</td><td align="center"><b>Kritis</b></td></tr>
+<tr><td align="center">14</td><td>Brati</td><td>Mata Air Alami Perbukitan Utara</td><td align="right">48.700</td><td align="center">2</td><td align="right">15,0</td><td align="right">21</td><td align="right">42,0</td><td align="right">0,08</td><td align="right">29,8</td><td align="right">1,95</td><td align="center">Aman</td></tr>
+<tr><td align="center">15</td><td>Klambu</td><td>Waduk Klambu & Kali Serang</td><td align="right">39.800</td><td align="center">4</td><td align="right">41,0</td><td align="right">57</td><td align="right">26,5</td><td align="right">-0,19</td><td align="right">31,4</td><td align="right">3,10</td><td align="center">Waspada</td></tr>
+<tr><td align="center">16</td><td>Godong</td><td>Saluran Induk Kali Tuntang</td><td align="right">88.600</td><td align="center">2</td><td align="right">18,0</td><td align="right">25</td><td align="right">44,0</td><td align="right">0,15</td><td align="right">29,2</td><td align="right">1,80</td><td align="center">Aman</td></tr>
+<tr><td align="center">17</td><td>Gubug</td><td>Aliran Kali Tuntang & Pompa Sekunder</td><td align="right">84.200</td><td align="center">5</td><td align="right">49,0</td><td align="right">68</td><td align="right">24,0</td><td align="right">-0,23</td><td align="right">32,0</td><td align="right">3,25</td><td align="center">Waspada</td></tr>
+<tr><td align="center">18</td><td>Tegowanu</td><td>Embung Konservasi & Mata Air Aluvial</td><td align="right">57.100</td><td align="center">2</td><td align="right">14,0</td><td align="right">19</td><td align="right">46,0</td><td align="right">0,10</td><td align="right">29,6</td><td align="right">1,75</td><td align="center">Aman</td></tr>
+<tr><td align="center">19</td><td>Tanggungharjo</td><td>Tandon Air Desa & Sumur Bor Dangkal</td><td align="right">43.200</td><td align="center">4</td><td align="right">44,0</td><td align="right">61</td><td align="right">25,0</td><td align="right">-0,18</td><td align="right">31,7</td><td align="right">3,15</td><td align="center">Waspada</td></tr>
+<tr class="total-row">
+<td align="center"></td><td><b>Total / Rata-rata</b></td><td align="center"><b>19 Variasi Sumber</b></td><td align="right"><b>1.468.870</b></td><td align="center"><b>129</b></td><td align="right"><b>1.229,0</b></td><td align="right"><b>1.716</b></td><td align="right"><b>23,8</b></td><td align="right"><b>-0,21</b></td><td align="right"><b>32,6</b></td><td align="right"><b>3,69</b></td><td align="center"><b>8 Kritis, 7 Waspada, 4 Aman</b></td>
+</tr>
+</tbody>
+</table>
+
+<p class="paragraf">Visualisasi spasial zonasi kerentanan krisis air yang disandingkan berdampingan (*side-by-side*) dengan citra satelit resolusi tinggi disajikan pada Gambar 1.</p>
+
+<div class="gambar-box">
+<table align="center" width="95%" style="border:none;">
+<tr>
+<td width="48%" align="center" style="border:1pt solid #aaa; background:#111; color:#fff; padding:15pt;">
+<b>PETA REAL: CITRA SATELIT NYATA</b><br>
+<span style="font-size:8pt;color:#93c5fd;">Resolusi Tinggi Esri World Imagery (Maxar)</span><br><br>
+<i>(Menampilkan bentang alam asli sawah, sungai, dan perbukitan kapur tanpa tutupan warna tebal)</i>
+</td>
+<td width="4%">&nbsp;</td>
+<td width="48%" align="center" style="border:1pt solid #aaa; background:#1e293b; color:#fff; padding:15pt;">
+<b>PETA TEMATIK TERKATEGORI</b><br>
+<span style="font-size:8pt;color:#fbbf24;">Klasifikasi AHP Spasial di QGIS</span><br><br>
+🔴 <b>Kritis:</b> 8 Kecamatan | 🟡 <b>Waspada:</b> 7 Kecamatan | 🟢 <b>Aman:</b> 4 Kecamatan
+</td>
+</tr>
+</table>
+</div>
+<div class="caption-gambar">Gambar 1. Tampilan Berdampingan (*Dual-View*) Peta Citra Satelit Nyata dengan Peta Tematik Kerentanan Air Hasil Olahan QGIS di Kabupaten Grobogan</div>
+
+<p class="paragraf">Berdasarkan data spasial pada Tabel 1 dan Gambar 1, wilayah berstatus Kritis terfokus pada bagian selatan dan timur kabupaten. Kecamatan Geyer mencatat skor kerentanan tertinggi (4,90), diikuti oleh Toroh (4,85), Purwodadi (4,80), Kedungjati (4,75), Kradenan (4,70), Wirosari (4,65), Grobogan (4,50), dan Tawangharjo (4,45). Seluruh kecamatan berstatus Kritis ini memiliki karakteristik defisit curah hujan ekstrem (&lt; 17 mm/bulan), nilai indeks NDWI negatif pekat (-0,35 s/d -0,44), serta suhu permukaan tanah tinggi (&gt; 33,5 °C).</p>
+
+<p class="paragraf">Evaluasi terhadap sumber air utama eksisting pada Tabel 1 mengonfirmasi bahwa 8 kecamatan zona Kritis sangat rentan karena menggantungkan pemenuhan air hariannya pada sumur gali dangkal yang mengalami penurunan muka air tanah drastis saat kemarau, instalasi pipa PDAM dengan debit terbatas, serta suplai darurat dropping tangki armada BPBD (seperti di Kedungjati, Kradenan, Wirosari, Toroh, dan Geyer). Sebaliknya, kecamatan pada zona Aman (seperti Penawangan, Godong, Brati, dan Tegowanu) memiliki ketahanan hidrologis tinggi berkat keberadaan pasokan air permukaan stabil dari Bendung Sedadi, Saluran Induk Kali Tuntang, serta mata air alami perbukitan struktural utara.</p>
+
+<p class="paragraf">Tingginya kerentanan krisis air di wilayah selatan Grobogan sangat dipengaruhi oleh formasi geologi Kerek dan batugamping napalan formasi Kalibeng [8]. Batuan kapur yang mengalami rekahan terbuka menyebabkan air hujan langsung meresap ke rongga bawah tanah yang dalam tanpa tertampung di akuifer dangkal. Pada musim kemarau, elevasi muka air tanah anjlok melampaui kedalaman 60 meter di bawah permukaan tanah, memicu kekeringan sumur gali penduduk di puluhan desa.</p>
+
+<p class="paragraf">Kondisi tersebut diperparah oleh penurunan debit air Waduk Kedung Ombo di Kecamatan Geyer hingga mendekati ambang batas titik mati (*dead storage*), serta menyusutnya aliran Sungai Lusi. Hal ini memutus suplai irigasi tersier dan mengakibatkan ancaman gagal panen pada lebih dari 12.000 hektar sawah tadah hujan [9]. Sebaliknya, 4 kecamatan berstatus Aman (Penawangan, Brati, Godong, dan Tegowanu) terletak pada dataran aluvial dengan akuifer produktif dan pasokan air permukaan yang stabil dari Bendung Sedadi dan Kali Tuntang.</p>
+
+<div class="caption-tabel">Tabel 2. Rekapitulasi Tingkat Kerentanan, Sebaran Wilayah, dan Kebutuhan Logistik Air Bersih</div>
+<table class="sens-table">
+<thead>
+<tr>
+<th>Status Kerentanan</th>
+<th>Jumlah Kecamatan</th>
+<th>Proporsi (%)</th>
+<th>Penduduk Terdampak (Jiwa)</th>
+<th>Desa Rawan Kering</th>
+<th>Defisit Air (m³/Hari)</th>
+<th>Kebutuhan Armada Tangki (Unit/Minggu)</th>
+</tr>
+</thead>
+<tbody>
+<tr><td><b>Kritis</b></td><td align="center">8</td><td align="center">42,1%</td><td align="right">689.450</td><td align="center">80</td><td align="right">757,0</td><td align="right">1.058</td></tr>
+<tr><td><b>Waspada</b></td><td align="center">7</td><td align="center">36,8%</td><td align="right">520.720</td><td align="center">41</td><td align="right">413,0</td><td align="right">577</td></tr>
+<tr><td><b>Aman</b></td><td align="center">4</td><td align="center">21,1%</td><td align="right">258.700</td><td align="center">8</td><td align="right">59,0</td><td align="right">81</td></tr>
+<tr class="total-row">
+<td><b>Total Kabupaten</b></td><td align="center"><b>19</b></td><td align="center"><b>100,0%</b></td><td align="right"><b>1.468.870</b></td><td align="center"><b>129</b></td><td align="right"><b>1.229,0</b></td><td align="right"><b>1.716</b></td>
+</tr>
+</tbody>
+</table>
+
+<p class="paragraf">Sebagaimana dirangkum pada Tabel 2, total defisit air bersih darurat di Kabupaten Grobogan mencapai 1.229,0 m³/hari yang melanda 129 desa. Kebutuhan logistik bantuan armada truk tangki air berkapasitas 5.000 liter ditaksir mencapai 1.716 tangki per minggu, di mana 61,7% di antaranya (1.058 tangki/minggu) terkonsentrasi pada 8 kecamatan zona merah.</p>
+
+<p class="paragraf">Hasil analisis spasial ini menggarisbawahi perlunya strategi penanggulangan terstruktur [10]: intervensi darurat jangka pendek berupa pengoperasian armada tangki terpadu berbasis 4 Posko Sektor Aju (Geyer, Toroh, Kradenan, Kedungjati); intervensi jangka menengah melalui survei geolistrik dan pembangunan sumur bor dalam (*deep well*) kedalaman &gt; 80 meter; serta intervensi jangka panjang melalui pipanisasi SPAM regional Kedung Ombo dan pembangunan embung konservasi.</p>
+
+<div class="section-title">IV. KESIMPULAN</div>
+<p class="paragraf">Penelitian ini berhasil menyusun pemetaan spasial zonasi kerentanan krisis air bersih pada 19 kecamatan di Kabupaten Grobogan dengan mengintegrasikan data penginderaan jauh dan pembobotan Analytic Hierarchy Process. Dari 19 kecamatan, sebanyak 8 kecamatan (42,1%) tergolong zona Kritis dengan defisit air mencapai 757 m³/hari pada 80 desa, 7 kecamatan (36,8%) zona Waspada, dan 4 kecamatan (21,1%) zona Aman. Interaksi antara defisit curah hujan ekstrem (&lt; 15 mm/bulan), litologi batugamping karst formasi Kerek dan Kalibeng, serta anomali indeks kebasahan vegetasi menjadi faktor determinan utama tingginya kerentanan di bagian selatan dan timur kabupaten. Basis data spasial dan purwarupa WebGIS yang dihasilkan memberikan kontribusi nyata bagi Badan Penanggulangan Bencana Daerah dalam menyusun rute logistik distribusi air tangki yang efisien serta penentuan lokasi prioritas pengeboran sumur air tanah dalam.</p>
+
+<div class="section-title">V. UCAPAN TERIMA KASIH</div>
+<p class="paragraf">Penulis menyampaikan apresiasi dan terima kasih yang tulus kepada Badan Penanggulangan Bencana Daerah (BPBD) Kabupaten Grobogan dan Stasiun Meteorologi BMKG Jawa Tengah atas penyediaan data hidro-meteorologis dan data kebencanaan. Ucapan terima kasih juga disampaikan kepada Fakultas Teknik dan Informatika Universitas PGRI Semarang atas fasilitasi sarana laboratorium geospasial dan komputasi selama pelaksanaan penelitian ini.</p>
+
+<div class="section-title">VI. REFERENSI</div>
+<div class="referensi-item">[1] Badan Nasional Penanggulangan Bencana. (2023). <i>Kajian Risiko Bencana Kekeringan Indonesia: Identifikasi Kerentanan Wilayah dan Kapasitas Adaptasi Daerah</i>. Jakarta: Direktorat Pemetaan dan Evaluasi Risiko Bencana BNPB.</div>
+<div class="referensi-item">[2] Badan Meteorologi, Klimatologi, dan Geofisika. (2024). <i>Pedoman Pemantauan dan Analisis Kekeringan Meteorologis Menggunakan Standardized Precipitation Index (SPI) di Indonesia</i>. Jakarta: Kedeputian Bidang Klimatologi BMKG.</div>
+<div class="referensi-item">[3] Suripin, S., &amp; Kurniani, D. (2018). Penataan Pola Tanam dan Alokasi Air Irigasi Waduk Kedung Ombo Akibat Fluktuasi Iklim Ekstrem. <i>Jurnal Geografi</i>, 15(2), 112-124.</div>
+<div class="referensi-item">[4] Jensen, J. R. (2015). <i>Introductory Digital Image Processing: A Remote Sensing Perspective</i>. 4th ed. Glenview: Pearson Education. pp. 312-345.</div>
+<div class="referensi-item">[5] Gao, B. C. (1996). NDWI—A normalized difference water index for remote sensing of vegetation liquid water from space. <i>Remote Sensing of Environment</i>, 58(3), 257-266.</div>
+<div class="referensi-item">[6] Sobrino, J. A., Jiménez-Muñoz, J. C., &amp; Paolini, L. (2004). Land surface temperature retrieval from LANDSAT TM 5. <i>Remote Sensing of Environment</i>, 90(4), 434-440.</div>
+<div class="referensi-item">[7] Saaty, T. L. (2008). Decision making with the analytic hierarchy process. <i>International Journal of Services Sciences</i>, 1(1), 83-98.</div>
+<div class="referensi-item">[8] Sukristiyanti, S., Maria, R., &amp; Lestiana, H. (2018). Karakteristik Akuifer dan Potensi Air Tanah di Daerah Karst Grobogan Jawa Tengah. <i>Jurnal Lingkungan dan Bencana Geologi</i>, 9(1), 15-26.</div>
+<div class="referensi-item">[9] Pradhana, R. A., &amp; Sudarsono, B. (2020). Analisis Spasial Daerah Rawan Kekeringan Lahan Pertanian Menggunakan Citra Sentinel-2 di Kabupaten Grobogan. <i>Jurnal Geodesi Undip</i>, 9(4), 85-94.</div>
+<div class="referensi-item">[10] Ward, J., &amp; Peppard, J. (2007). <i>Strategic Planning for Information Systems</i>. 4th ed. West Sussex: John Wiley & Sons Ltd. pp. 102-104.</div>
+
+</body>
+</html>

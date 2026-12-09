@@ -1,0 +1,100 @@
+No,Nama_Mata_Air,Desa,Kecamatan,Debit_Lt_Dt,Peruntukan,Sudah_Dikelola,Sumber
+1,Mudal,Sugihmanik,Tanggungharjo,30.0,"Air Baku, Irigasi",Sudah,Mantri Pengairan
+2,Sendang Gede,Mrisi,Tanggungharjo,10.0,Air Baku,Sudah,Mantri Pengairan
+3,Sendang Werot,Mrisi,Tanggungharjo,5.0,Air Baku,Sudah,Mantri Pengairan
+4,Sendang Lho,Mrisi,Tanggungharjo,5.0,Air Baku,Sudah,Mantri Pengairan
+5,Sendang Mliwung Lanang,Kalimaro,Kedungjati,10.0,Air Baku,Sudah,Mantri Pengairan
+6,Sendang Mliwung Wedok,Kalimaro,Kedungjati,5.0,Air Baku,Sudah,Mantri Pengairan
+7,Joko Towo,Tanggungharjo,Tanggungharjo,5.0,"Air Baku, Irigasi",Sudah,Mantri Pengairan
+8,Sendang Sari,Tanggungharjo,Tanggungharjo,20.0,Air Baku,Sudah,Mantri Pengairan
+9,Sendang Persen,Jumo,Kedungjati,4.0,Air Baku,Sudah,Mantri Pengairan
+10,Sendang Brumbung Karangrandu,Jumo,Kedungjati,4.0,Air Baku,Sudah,Mantri Pengairan
+11,Sendang Wowo Kebonagung,Jumo,Kedungjati,4.0,Air Baku,Sudah,Mantri Pengairan
+12,Sendang Kebonagung 1,Jumo,Kedungjati,3.0,Air Baku,Sudah,Mantri Pengairan
+13,Sendang Kebonagung 2,Jumo,Kedungjati,2.0,Air Baku,Sudah,Mantri Pengairan
+14,Sendang Brumbung Gajahmati,Jumo,Kedungjati,5.0,Air Baku,Sudah,Mantri Pengairan
+15,Sendang Es,Ngambakrejo,Tanggungharjo,2.0,Air Baku,Sudah,Mantri Pengairan
+16,Sendang Muraren,Ngambakrejo,Tanggungharjo,2.0,Air Baku,Sudah,Mantri Pengairan
+17,Sendang Ngrawing,Temurejo,Karangrayung,2.0,Air Baku,Sudah,Mantri Pengairan
+18,Sendang Ngambak,Temurejo,Karangrayung,3.0,Air Baku,Sudah,Mantri Pengairan
+19,Sendang Temur,Tlogotirto,Gabus,100.0,"Air Baku, Irigasi",Sudah,Mantri Pengairan
+20,Sendang Condrogeni,Tlogotirto,Gabus,5.0,Air Baku,Sudah,Mantri Pengairan
+21,Sendang Getas,Termas,Karangrayung,5.0,Air Baku,Sudah,Mantri Pengairan
+22,Sendang Penganten,Termas,Karangrayung,3.0,Air Baku,Sudah,Mantri Pengairan
+23,Sendang Ngubalan,Sumberjosari,Karangrayung,4.0,Air Baku,Sudah,Mantri Pengairan
+24,Sendang Perikanan,Sumberjosari,Karangrayung,2.0,Air Baku,Sudah,Mantri Pengairan
+25,Sendang Sumberjosari,Sumberjosari,Karangrayung,8.0,"Air Baku, Irigasi",Sudah,Mantri Pengairan
+26,Sendang Teleng,Termas,Karangrayung,5.0,Mengalir ke sungai teleng,Belum,Mantri Pengairan
+27,Sendang Grobogan,Termas,Karangrayung,,-,Belum,Mantri Pengairan
+28,Sendang Daren,Termas,Karangrayung,,-,Belum,Mantri Pengairan
+29,Sendang Beruk,Dempel,Karangrayung,10.0,"Air Baku, Irigasi",Sudah,Mantri Pengairan
+30,Sendang Tongrubuh,Ketro,Karangrayung,5.0,Air Baku,Sudah,Mantri Pengairan
+31,Sendang Sucen,Ketro,Karangrayung,3.0,Air Baku,Sudah,Mantri Pengairan
+32,Sendang Ketro,Ketro,Karangrayung,2.0,Air Baku,Sudah,Mantri Pengairan
+33,Sendang Wadang,Katekan,Brati,4.0,Air Baku,Sudah,Mantri Pengairan
+34,Sendang Ngreceh,Katekan,Brati,4.0,Air Baku,Sudah,Mantri Pengairan
+35,Kalitengah,Katekan,Brati,3.0,Air Baku,Sudah,Mantri Pengairan
+36,Ngimprak,Katekan,Brati,2.0,Air Baku,Sudah,Mantri Pengairan
+37,Mata Air Guyangan,Guyangan,Godong,2.0,Air Baku,Sudah,Mantri Pengairan
+38,Mata Air Kramat,Kramat,Penawangan,0.5,Air Baku,Sudah,Mantri Pengairan
+39,Mata Air Bulusan,Jipang,Penawangan,0.5,Air Baku,Sudah,Mantri Pengairan
+40,Mata Air Tangkis,Pangkalan,Karangrayung,0.5,Air Baku,Sudah,Mantri Pengairan
+41,Sendang Guwo Sinawah,Kronggen,Brati,100.0,"Air Baku, Irigasi",Sudah,Mantri Pengairan
+42,Mata Air Selojari,Selojari,Klambu,100.0,"Air Baku, Irigasi",Sudah,Mantri Pengairan
+43,Mata Air Gedangan,Penganten,Klambu,75.0,"Air Baku, Irigasi",Sudah,Mantri Pengairan
+44,Sendang Keongan,Penganten,Klambu,200.0,"Air Baku, Irigasi",Sudah,Mantri Pengairan
+45,Sendang Ngesong,Karangasem,Wirosari,1000.0,"Air Baku, Irigasi",Sudah,Mantri Pengairan
+46,Mata Air Mudal I,Karangasem,Wirosari,200.0,"Air Baku, Irigasi",Sudah,Mantri Pengairan
+47,Sendang Waru,Karangasem,Wirosari,2.0,Air Baku,Sudah,Mantri Pengairan
+48,Sendang Geneng,Karangasem,Wirosari,2.0,Air Baku,Sudah,Mantri Pengairan
+49,Sendang Dukun,Nglinduk,Gabus,2.0,Air Baku,Sudah,Mantri Pengairan
+50,Sendang Penganten,Nglinduk,Gabus,2.0,Air Baku,Sudah,Mantri Pengairan
+51,Sendang Noto,Nglinduk,Gabus,2.0,Air Baku,Sudah,Mantri Pengairan
+52,Sendang Kapung,Kapung,Tanggungharjo,2.0,Air Baku,Sudah,Mantri Pengairan
+53,Sendang Ngombak,Ngombak,Kedungjati,2.0,Air Baku,Sudah,Mantri Pengairan
+54,Sendang Kedung Ori,Prigi,Kedungjati,2.0,Air Baku,Sudah,Mantri Pengairan
+55,Sendang Prigi,Prigi,Kedungjati,2.0,Air Baku,Sudah,Mantri Pengairan
+56,Pondok Sendang Sirah,Sumber Jatipohon,Grobogan,27.0,"Air Baku, Irigasi",Sudah,Mantri Pengairan
+57,Sendang Sedayu,Sedayu,Grobogan,27.0,"Air Baku, Irigasi",Sudah,Mantri Pengairan
+58,Sendang Lanang,Sedayu,Grobogan,2.0,Air Baku,Sudah,Tokoh Masyarakat
+59,Sendang Bilong Sandi,Sedayu,Grobogan,10.0,Air Baku,Sudah,Tokoh Masyarakat
+60,Sendang Lanang Sandi,Sedayu,Grobogan,2.0,Air Baku,Sudah,Mantri Pengairan
+61,Sendang Sadang,Lebengjumuk,Grobogan,24.0,"Air Baku, Irigasi",Sudah,Mantri Pengairan
+62,Mata Air Beni,Tanjungrejo,Wirosari,6.5,Air Baku,Sudah,Mantri Pengairan
+63,Sendang Boyo,Karangasem,Wirosari,0.0,-,Sudah,Mantri Pengairan
+64,Mata Air Widuri,Kemaduhbatur,Tawangharjo,109.2,-,Sudah,Mantri Pengairan
+65,Mata Air Sendang Mundu,Kemaduhbatur,Tawangharjo,10.0,-,Sudah,Mantri Pengairan
+66,Anggil-anggil,Dokoro,Wirosari,13.0,-,Sudah,Mantri Pengairan
+67,Batang,Taruman,Klambu,39.0,-,Sudah,Mantri Pengairan
+68,Blimbing,Dokoro,Wirosari,65.0,-,Sudah,Mantri Pengairan
+69,Brongkah,Karangasem,Wirosari,29.9,-,Sudah,Mantri Pengairan
+70,Brubulan,Karangasem,Wirosari,52.0,-,Sudah,Mantri Pengairan
+71,Buduran,Karangasem,Wirosari,26.0,-,Sudah,Mantri Pengairan
+72,Candi,Plosorejo,Tawangharjo,19.5,-,Sudah,Mantri Pengairan
+73,Carikan,Kemaduhbatur,Tawangharjo,13.0,-,Sudah,Mantri Pengairan
+74,Coyo,Mlowokarangtalun,Pulokulon,27.0,Air Baku,Sudah,Mantri Pengairan
+75,Dokoro,Dokoro,Wirosari,27.0,Air Baku,Sudah,Mantri Pengairan
+76,Watusong,Sedayu,Grobogan,0.0,"Air Baku, Irigasi",Sudah,Mantri Pengairan
+77,Tapan Blabag,Kemaduhbatur,Tawangharjo,71.5,"Air Baku, Irigasi",Sudah,Mantri Pengairan
+78,Sucen,Taruman,Klambu,14.3,"Air Baku, Irigasi",Sudah,Mantri Pengairan
+79,Gempol,Mojorebo,Wirosari,16.9,"Air Baku, Irigasi",Sudah,Mantri Pengairan
+80,Balekambang,Mlowokarangtalun,Pulokulon,30.0,"Air Baku, Irigasi",Sudah,Mantri Pengairan
+81,Ketek,Sumberagung,Ngaringan,52.0,"Air Baku, Irigasi",Sudah,Mantri Pengairan
+82,Genggeng Geneng,Karangasem,Wirosari,32.5,"Air Baku, Irigasi",Sudah,Mantri Pengairan
+83,Godan,Godan,Tawangharjo,64.0,"Air Baku, Irigasi",Sudah,Mantri Pengairan
+84,Jambe,Tegalrejo,Wirosari,3.9,"Air Baku, Irigasi",Sudah,Mantri Pengairan
+85,Madoh,Kemaduhbatur,Tawangharjo,32.5,"Air Baku, Irigasi",Sudah,Mantri Pengairan
+86,Mulyo,Mojorebo,Wirosari,16.5,"Air Baku, Irigasi",Sudah,Mantri Pengairan
+87,Pucung,Dokoro,Wirosari,13.0,"Air Baku, Irigasi",Sudah,Mantri Pengairan
+88,Pancur,Sumberagung,Ngaringan,13.0,"Air Baku, Irigasi",Sudah,Mantri Pengairan
+89,Mata Air Coran,Mlowokarangtalun,Pulokulon,13.0,Irigasi,Sudah,Mantri Pengairan
+90,Garengan,Kemaduhbatur,Tawangharjo,13.0,"Air Baku, Irigasi",Sudah,Mantri Pengairan
+91,Pakuwon Kanan,Sumberagung,Ngaringan,32.5,"Air Baku, Irigasi",Sudah,Mantri Pengairan
+92,Ngrenjah,Sumberagung,Ngaringan,37.7,"Air Baku, Irigasi",Sudah,Mantri Pengairan
+93,Gading,Tambakselo,Wirosari,39.0,"Air Baku, Irigasi",Sudah,Mantri Pengairan
+94,Pakuwon Kiri,Tambakselo,Wirosari,26.0,"Air Baku, Irigasi",Sudah,Mantri Pengairan
+95,Kembang Kuning,Sumberagung,Ngaringan,32.5,"Air Baku, Irigasi",Sudah,Mantri Pengairan
+96,Jlono,Sumberagung,Ngaringan,171.6,"Air Baku, Irigasi",Sudah,Mantri Pengairan
+97,Ngaliman,Sumberagung,Ngaringan,149.5,"Air Baku, Irigasi",Sudah,Mantri Pengairan
+98,Mojorebo,Mojorebo,Wirosari,10.4,"Air Baku, Irigasi",Sudah,Mantri Pengairan
+99,Gedong,Kemaduhbatur,Tawangharjo,32.5,"Air Baku, Irigasi",Sudah,Mantri Pengairan
